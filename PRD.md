@@ -1,3 +1,6 @@
+
+
+
 ---
 role: product_scope_definition ( PRD )
 purpose: "Este documento define estritamente o ESCOPO DE NEGÓCIO, REQUISITOS FUNCIONAIS e FLUXOS DE USUÁRIO. Ele descreve O QUE construir e POR QUE construir, permanecendo totalmente agnóstico à tecnologia, código ou design visual."
@@ -247,3 +250,17 @@ O site tem **4 páginas principais** + **1 página de erro**.
 - Acessibilidade WCAG 2.2 AA em todas as páginas.
 - Validação com axe DevTools: sem violações críticas.
 - Teste manual: navegação completa só com teclado.
+
+## 7. Checklist de Qualidade
+
+- [ ] Linguagem sem jargões: termos bíblicos explicados para leitor leigo
+- [ ] Tom coloquial: texto usa "você" e "a gente", frases curtas
+- [ ] Acessibilidade: contraste >= 4.5:1, focus-visible, targets >= 48px
+- [ ] Performance: Lighthouse >= 95 em Performance e Acessibilidade
+- [ ] NVT: citacoes biblicas nas legendas usam Nova Versao Transformadora
+- [ ] Mobile-First: layout funcional em mobile primeiro, depois desktop
+- [ ] Sem JS obrigatorio: funcionalidade basica funciona sem JavaScript
+- [ ] Foco visivel: outline de 3px em --petroleo ao focar em elementos
+- [ ] Reduzido de movimento: animações desativadas se usuario ativar prefers-reduced-motion
+- [ ] Propósito claro: cada pagina tem objetivo claro (listar videos, mostrar detalhes)
+
